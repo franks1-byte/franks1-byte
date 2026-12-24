@@ -1,6 +1,6 @@
 # John Francis Engada
 
-**BSIT Student | CISCO Track | Web Development**
+**BSIT Student | CISCO Track | Web Development**<br>
 Liceo de Cagayan University, Cagayan de Oro City, Philippines
 
 [Portfolio](https://franks1-byte.github.io/) | [Email](mailto:jfengada49137@liceo.edu.ph) | [All repositories](https://github.com/franks1-byte?tab=repositories)
