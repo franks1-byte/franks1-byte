@@ -19,7 +19,7 @@ I build real-world business apps, browser games, and AI tools — and I learn by
 
 ### 🧑‍💻 About me
 
-- 🎓 Student at **Liceo de Cagayan University**, member of **CIT MEDIA**
+- 🎓 **BSIT student** (CISCO track, web development) at **Liceo de Cagayan University**, member of **CIT MEDIA**
 - 🛠️ I like building apps that solve problems for real Filipino businesses — sari-sari stores, bakeries, canteens, gyms, coops, transport operators
 - 🎮 I also make browser games, 3D scenes, and Roblox games
 - 🚩 Training every day with my crew for **Hack4Gov** (capture-the-flag) on picoCTF
